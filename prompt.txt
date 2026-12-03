@@ -1,0 +1,1 @@
+Build the R1 entry for the make.fun competition "The End Is Nigh: Funniest Doomsday Prediction": a Python program (stdlib only) that writes one original, distinctive one-line doomsday prediction — a specific date plus a short funny reason tied to that date — to /output/entry.txt, plus an MIT LICENSE and a README with repo-specific make.fun badges linked to the bounty page.
